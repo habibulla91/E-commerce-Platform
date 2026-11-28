@@ -12,6 +12,7 @@ import SetNewPassword from "./pages/Login Signup ResetPassword/ResetPassword/Set
 import ViewCart from "./pages/Cart/ViewCart";
 import SellerDashboard from "./pages/SellerDashboard/SellerDashboard";
 import Contact from "./pages/Contact/Contact";
+import BuyerDashboard from './pages/BuyerDashboard/BuyerDashboard';
 function App() {
   return (
     <div className="min-h-screen mx-auto">
@@ -29,6 +30,7 @@ function App() {
         <Route path="/set-new-password" element={<SetNewPassword />} />
         <Route path="/my-cart" element={<ViewCart />} />
         <Route path="/seller-dashboard" element={<SellerDashboard />} />
+        <Route path="/buyerdashboard" element={<BuyerDashboard/>} />
       </Routes>
     </div>
   );
