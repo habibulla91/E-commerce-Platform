@@ -3,14 +3,27 @@ import Footer from '../../components/footer/Footer';
 import ExpandingPanels from '../../components/UIKIT/ExpandingPanles';
 import TopHeader from './../../components/header/TopHeader';
 import PrimaryButton from './../../components/UIKIT/PrimaryButton';
+import { useNavigate } from "react-router-dom";
 function Contact() {
+
+    const navigate = useNavigate();
+
     return (
         <div className='w-full max-w-[--max-width]'>
                 <div>
                     <TopHeader />
                 </div>
-            <div  className='w-[90%] mx-auto'>
                 
+            <div  className='w-[90%] mx-auto'>
+                <div>
+                    
+                    <div className='my-5 flex gap-5 items-center'>
+                        <button onClick={()=> navigate(-1)}>
+                            <i className="bi bi-arrow-left-short cursor-pointer text-[var(--salmon-pink)] font-semibold text-[length:var(--fs-1)] w-12 h-12 inline-flex items-center justify-center  rounded-full bg-[#fee8ea]"></i>
+                        </button>
+                        <h2 className='text-[length:var(--fs-1)] font-bold'>Contact Us</h2>
+                    </div>
+                </div>
                 <div className='grid grid-cols-4 mt-5 gap-5'>
                     <div className='rounded p-5 shadow'>
                         <div>
